@@ -6,7 +6,7 @@ from ui import auth
 
 @auth.role_required(["admin", "tukang_parkir"])
 def show_presensi_page():
-    st.title("📝 Presensi Juru Parkir (Dummy)")
+    st.title("📝 Presensi Juru Parkir")
 
     if "presensi_history" not in st.session_state:
         st.session_state.presensi_history = []
@@ -20,7 +20,7 @@ def show_presensi_page():
     col_form, col_cam = st.columns([3, 1])
 
     with col_form:
-        st.subheader("📸 Face Recognition Dummy (Webcam)")
+        st.subheader("📸 Face Recognition")
         cam_file = st.camera_input("Ambil foto wajah untuk presensi")
 
         st.subheader("📍 Simulasi Geolocation")
